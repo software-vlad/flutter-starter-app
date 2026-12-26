@@ -33,12 +33,13 @@ flutter run
 flutter-starter-app/
 ├── lib/main.dart       # App entry + counter feature
 ├── pubspec.yaml        # Flutter project manifest
+├── analysis_options.yaml
 ├── README.md           # This file
 ├── LICENSE             # MIT License
-├── android/            # Android project
-├── ios/                # iOS project
 └── .gitignore          # Flutter standard ignores
 ```
+
+> **Note:** Platform runner folders (`android/`, `ios/`, `web/`, etc.) are not committed. Generate them once with `flutter create .` from the project root before running on a device or emulator.
 
 ## Keywords
 
